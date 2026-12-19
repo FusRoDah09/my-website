@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal website of Darpan Choudhary.">
+    <title>{{ title or "Darpan Choudhary" }}</title>
+    {% if pageStyles == "/css/home.css" %}<link rel="preload" as="image" href="/images/cat-banner-hq-poster.webp" fetchpriority="high">{% endif %}
+    <style>{% include "../css/style.css" %}</style>
+    {% if pageStyles == "/css/home.css" %}<style>{% include "../css/home.css" %}</style>{% endif %}
+</head>
+<body>
+    <nav style="display: flex; align-items: center; gap: 10px;">
+        <img src="/images/nav-cat.webp" width="50" height="39" alt="concac" loading="eager" decoding="async" style="flex: 0 0 auto;"/>
+        <div>
+            <a href="/">Home</a> |
+            <a href="/bio/">Bio</a> |
+            <a href="/writings/">Writings</a> |
+            <a href="/books/">Books</a> |
+            <a href="/investments/">Investments</a> |
+            <a href="/cats/">Cats</a> |
+            <a href="/links/">Links</a>
+        </div>
+    </nav>
+
+    <main>
+        {{ content | safe }}
+    </main>
+    
+    {% include "footer.njk" %}
+</body>
+</html>
