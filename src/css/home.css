@@ -1,5 +1,34 @@
 .meowl-pet {
-    margin: 30px 0 10px;
+    --pet-spacing: 30px;
+    display: grid;
+    grid-template-columns: 88px minmax(0, 1fr);
+    column-gap: var(--pet-spacing);
+    margin: var(--pet-spacing) 0 10px;
+}
+
+.meowl-pet__cats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    place-items: center;
+}
+
+.meowl-pet__cats span {
+    width: min(100%, 126px);
+    aspect-ratio: 1;
+    background: url("/images/four-cats.jpg") top left / 200% 200% no-repeat;
+    filter: brightness(1.08);
+}
+
+.meowl-pet__cats span:nth-child(2) {
+    background-position: top right;
+}
+
+.meowl-pet__cats span:nth-child(3) {
+    background-position: bottom left;
+}
+
+.meowl-pet__cats span:nth-child(4) {
+    background-position: bottom right;
 }
 
 .meowl-pet__stage {
@@ -61,6 +90,6 @@
 
 @media (max-width: 560px) {
     .meowl-pet {
-        margin-top: 22px;
+        --pet-spacing: 22px;
     }
 }

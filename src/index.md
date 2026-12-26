@@ -26,6 +26,12 @@ pageStyles: /css/home.css
     </button>
     <span id="meowl-pet-status" class="meowl-pet__status" aria-live="polite">Meowl is waiting for pets.</span>
   </div>
+  <div class="meowl-pet__cats" role="img" aria-label="Four kittens with different expressions">
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
 </section>
 
 <script>
